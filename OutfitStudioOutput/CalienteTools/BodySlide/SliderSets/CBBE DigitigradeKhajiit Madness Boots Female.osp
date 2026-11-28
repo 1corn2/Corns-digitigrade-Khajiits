@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="2">
+    <SliderSet name="CBBE DigitigradeKhajiit Madness Boots Female" id="14127956-9105-48d0-ae81-d8ab7480e422">
+        <ReferenceInfo ProjectFile="SliderSets\CBBEDigitigradeKhajiitWrapsCutFemale.osp" ProjectName="CBBEDigitigradeKhajiitWrapsCutFemale" ShapeName="FootPaws_Base"/>
+        <DataFolder>CBBE DigitigradeKhajiit Madness Boots Female</DataFolder>
+        <SourceFile>CBBE DigitigradeKhajiit Madness Boots Female.nif</SourceFile>
+        <OutputPath>meshes\creationclub\bgssse025\armor\digitigrade\madness</OutputPath>
+        <OutputFile GenWeights="true" PreventMorphFile="false" KeepZappedShapes="false">madnessbootsf</OutputFile>
+        <Shape target="FootPaws_Base" DataFolder="VanillaDigitigradeKhajiitFeetFemale;CBBEDigitigradeKhajiitFeetFemale">FootPaws_Base</Shape>
+        <Shape target="Madness_Armor_f_Boots">Madness_Armor_f_Boots</Shape>
+        <Shape target="shoes" DataFolder="VanillaDigitigradeKhajiitWrapsCutFemale;CBBEDigitigradeKhajiitWrapsCutFemale">shoes</Shape>
+        <Slider name="Wraps" invert="false" small="0" big="0" zap="true">
+            <Data name="shoesWraps" target="shoes">CBBEDigitigradeKhajiitWrapsCutFemale.osd\shoesWraps</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="FootPaws_BaseAnkleSize" target="FootPaws_Base">CBBEDigitigradeKhajiitFeetFemale.osd\FootPaws_BaseAnkleSize</Data>
+            <Data name="Madness_Armor_f_BootsAnkleSize" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsAnkleSize</Data>
+            <Data name="shoesAnkleSize" target="shoes">CBBEDigitigradeKhajiitWrapsCutFemale.osd\shoesAnkleSize</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsCalfSize" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsCalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsCalfSmooth" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsCalfSmooth</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsChubbyLegs" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsChubbyLegs</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsKneeHeight" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsKneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsKneeShape" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsKneeShape</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsLegShapeClassic" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsLegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsLegsThin" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsLegsThin</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsMuscleLegs" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsMuscleLegs</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_Boots7B Lower" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_Boots7B Lower</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsVanillaSSEHi" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsVanillaSSELo" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsOldBaseShape" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsOldBaseShape</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_Boots7BLeg_v2" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_Boots7BLeg_v2</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsCalfFBThicc_v2" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsCalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsKneeTogether_v2" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsKneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsLegSpread_v2" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsLegSpread_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_f_BootsMuscleMoreLegs_v2" target="Madness_Armor_f_Boots" local="true">CBBE DigitigradeKhajiit Madness Boots Female.osd\Madness_Armor_f_BootsMuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="FeetFeminine" invert="false" small="0" big="0">
+            <Data name="FootPaws_BaseFeetFeminine" target="FootPaws_Base">CBBEDigitigradeKhajiitFeetFemale.osd\FootPaws_BaseFeetFeminine</Data>
+            <Data name="shoesFeetFeminine" target="shoes">CBBEDigitigradeKhajiitWrapsCutFemale.osd\shoesFeetFeminine</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>
