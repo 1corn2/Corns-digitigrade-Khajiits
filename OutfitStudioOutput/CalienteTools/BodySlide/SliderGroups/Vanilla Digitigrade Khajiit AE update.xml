@@ -1,5 +1,47 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <SliderGroups>
+    <Group name="BHUNP 3BBB">
+        <Member name="BHUNP DigitigradeKhajiit Amber Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Darkseducer Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Fishing Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Goldensaint Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Madness Boots Female"/>
+    </Group>
+    <Group name="BHUNP Digitigrade Khajiit">
+        <Member name="BHUNP DigitigradeKhajiit Amber Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Darkseducer Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Fishing Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Goldensaint Boots Female"/>
+        <Member name="BHUNP DigitigradeKhajiit Madness Boots Female"/>
+    </Group>
+    <Group name="CBBE">
+        <Member name="CBBE DigitigradeKhajiit Amber Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Darkseducer Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Fishing Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Goldensaint Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Madness Boots Female"/>
+    </Group>
+    <Group name="CBBE Digitigrade Khajiit">
+        <Member name="CBBE DigitigradeKhajiit Amber Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Darkseducer Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Fishing Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Goldensaint Boots Female"/>
+        <Member name="CBBE DigitigradeKhajiit Madness Boots Female"/>
+    </Group>
+    <Group name="HIMBO">
+        <Member name="HIMBOVanilla DigitigradeKhajiit Amber Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Darkseducer Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Fishing Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Madness Boots Male"/>
+    </Group>
+    <Group name="HIMBOVanilla Digitigrade Khajiit">
+        <Member name="HIMBOVanilla DigitigradeKhajiit Amber Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Darkseducer Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Fishing Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male"/>
+        <Member name="HIMBOVanilla DigitigradeKhajiit Madness Boots Male"/>
+    </Group>
     <Group name="Vanilla Digitigrade Khajiit Female">
         <Member name="Vanilla DigitigradeKhajiit Amber Boots Female"/>
         <Member name="Vanilla DigitigradeKhajiit Darkseducer Boots Female"/>

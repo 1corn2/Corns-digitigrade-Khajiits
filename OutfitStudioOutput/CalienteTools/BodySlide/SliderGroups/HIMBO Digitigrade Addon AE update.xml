@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderGroups>
+    <Group name="HIMBO">
+        <Member name="HIMBOSOS DigitigradeKhajiit Amber Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Fishing Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Goldensaint Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Madness Boots Male"/>
+    </Group>
+    <Group name="HIMBOSOS Digitigrade Khajiit">
+        <Member name="HIMBOSOS DigitigradeKhajiit Amber Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Fishing Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Goldensaint Boots Male"/>
+        <Member name="HIMBOSOS DigitigradeKhajiit Madness Boots Male"/>
+    </Group>
+</SliderGroups>
