@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="2">
+    <SliderSet name="HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male" id="a9291c3b-731e-4e47-852d-c7750cac774f">
+        <ReferenceInfo ProjectFile="SliderSets\HIMBOVanillaDigitigradeKhajiitWrapsCutMale.osp" ProjectName="HIMBOVanillaDigitigradeKhajiitWrapsCutMale" ShapeName="FootPaws_Base"/>
+        <DataFolder>HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male</DataFolder>
+        <SourceFile>HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.nif</SourceFile>
+        <OutputPath>meshes\creationclub\bgssse025\armor\digitigrade\goldensaint</OutputPath>
+        <OutputFile GenWeights="true" PreventMorphFile="false" KeepZappedShapes="false">goldensaintbootsm</OutputFile>
+        <Shape target="FootPaws_Base" DataFolder="VanillaDigitigradeKhajiitFeetMale;HIMBOVanillaDigitigradeKhajiitFeetMale">FootPaws_Base</Shape>
+        <Shape target="MaleGoldenSaint_Boots">MaleGoldenSaint_Boots</Shape>
+        <Shape target="shoes" DataFolder="HIMBOVanillaDigitigradeKhajiitWrapsCutMale">shoes</Shape>
+        <Slider name="Weight 0 to 1" invert="false" small="0" big="100" hidden="true">
+            <Data name="FootPaws_BaseWeight 0 to 1" target="FootPaws_Base">HIMBOVanillaDigitigradeKhajiitFeetMale.osd\FootPaws_BaseWeight 0 to 1</Data>
+            <Data name="MaleGoldenSaint_BootsWeight 0 to 1" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsWeight 0 to 1</Data>
+            <Data name="shoesWeight 0 to 1" target="shoes" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\shoesWeight 0 to 1</Data>
+        </Slider>
+        <Slider name="Chubby" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsChubby" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsChubby</Data>
+        </Slider>
+        <Slider name="Lean" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLean" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLean</Data>
+        </Slider>
+        <Slider name="Muscle" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsMuscle" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsMuscle</Data>
+        </Slider>
+        <Slider name="SOSlike" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsSOSlike" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsSOSlike</Data>
+        </Slider>
+        <Slider name="LegsSize" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsSize" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsSize</Data>
+        </Slider>
+        <Slider name="LegsThigh" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsThigh" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsThigh</Data>
+        </Slider>
+        <Slider name="LegsThinner" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsThinner" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsThinner</Data>
+        </Slider>
+        <Slider name="LegsChubby" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsChubby" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsChubby</Data>
+        </Slider>
+        <Slider name="LegsFemurUpper" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsFemurUpper" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsFemurUpper</Data>
+        </Slider>
+        <Slider name="LegsFemurLower" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsFemurLower" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsFemurLower</Data>
+        </Slider>
+        <Slider name="LegsFemurSide" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsFemurSide" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsFemurSide</Data>
+        </Slider>
+        <Slider name="LegsFemurBack" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsFemurBack" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsFemurBack</Data>
+        </Slider>
+        <Slider name="LegsKneePit" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsKneePit" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsKneePit</Data>
+        </Slider>
+        <Slider name="LegsCalfSize" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsCalfSize" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsCalfSize</Data>
+        </Slider>
+        <Slider name="LegsCalfWidth" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsCalfWidth" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsCalfWidth</Data>
+        </Slider>
+        <Slider name="LegsCalfUpper" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsCalfUpper" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsCalfUpper</Data>
+        </Slider>
+        <Slider name="LegsCalfLower" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsCalfLower" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsCalfLower</Data>
+        </Slider>
+        <Slider name="LegsCalfFlatten" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsCalfFlatten" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsCalfFlatten</Data>
+        </Slider>
+        <Slider name="LegsShinCrease" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsShinCrease" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsShinCrease</Data>
+        </Slider>
+        <Slider name="FemmeB" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsFemmeB" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsFemmeB</Data>
+        </Slider>
+        <Slider name="LegsThighUpperSide" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsThighUpperSide" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsThighUpperSide</Data>
+        </Slider>
+        <Slider name="LegsVastusMReduction" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsVastusMReduction" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsVastusMReduction</Data>
+        </Slider>
+        <Slider name="BodyMass" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsBodyMass" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsBodyMass</Data>
+        </Slider>
+        <Slider name="SSBBW butt growth" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsSSBBW butt growth" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsSSBBW butt growth</Data>
+        </Slider>
+        <Slider name="SamuelLike" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsSamuelLike" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsSamuelLike</Data>
+        </Slider>
+        <Slider name="LegsThighInnerSide" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsThighInnerSide" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsThighInnerSide</Data>
+        </Slider>
+        <Slider name="LegsKneeInner" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsKneeInner" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsKneeInner</Data>
+        </Slider>
+        <Slider name="LegsKneeOuter" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsKneeOuter" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsKneeOuter</Data>
+        </Slider>
+        <Slider name="LegsThighIn" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsThighIn" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsThighIn</Data>
+        </Slider>
+        <Slider name="LegsCalfSideIn" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsCalfSideIn" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsCalfSideIn</Data>
+        </Slider>
+        <Slider name="LegsCalfOut" invert="false" small="0" big="0">
+            <Data name="MaleGoldenSaint_BootsLegsCalfOut" target="MaleGoldenSaint_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Goldensaint Boots Male.osd\MaleGoldenSaint_BootsLegsCalfOut</Data>
+        </Slider>
+        <Slider name="Wraps" invert="false" small="0" big="0" zap="true">
+            <Data name="shoesWraps" target="shoes">HIMBOVanillaDigitigradeKhajiitWrapsCutMale.osd\shoesWraps</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

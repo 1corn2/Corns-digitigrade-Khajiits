@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="2">
+    <SliderSet name="HIMBOVanilla DigitigradeKhajiit Madness Boots Male" id="104bfdd2-bd8f-4a13-beb6-5bbf21159c45">
+        <ReferenceInfo ProjectFile="SliderSets\HIMBOVanillaDigitigradeKhajiitWrapsCutMale.osp" ProjectName="HIMBOVanillaDigitigradeKhajiitWrapsCutMale" ShapeName="FootPaws_Base"/>
+        <DataFolder>HIMBOVanilla DigitigradeKhajiit Madness Boots Male</DataFolder>
+        <SourceFile>HIMBOVanilla DigitigradeKhajiit Madness Boots Male.nif</SourceFile>
+        <OutputPath>meshes\creationclub\bgssse025\armor\digitigrade\madness</OutputPath>
+        <OutputFile GenWeights="true" PreventMorphFile="false" KeepZappedShapes="false">madnessbootsm</OutputFile>
+        <Shape target="FootPaws_Base" DataFolder="VanillaDigitigradeKhajiitFeetMale;HIMBOVanillaDigitigradeKhajiitFeetMale">FootPaws_Base</Shape>
+        <Shape target="Madness_Armor_m_Boots">Madness_Armor_m_Boots</Shape>
+        <Shape target="shoes" DataFolder="HIMBOVanillaDigitigradeKhajiitWrapsCutMale">shoes</Shape>
+        <Slider name="Weight 0 to 1" invert="false" small="0" big="100" hidden="true">
+            <Data name="FootPaws_BaseWeight 0 to 1" target="FootPaws_Base">HIMBOVanillaDigitigradeKhajiitFeetMale.osd\FootPaws_BaseWeight 0 to 1</Data>
+            <Data name="Madness_Armor_m_BootsWeight 0 to 1" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsWeight 0 to 1</Data>
+            <Data name="shoesWeight 0 to 1" target="shoes" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\shoesWeight 0 to 1</Data>
+        </Slider>
+        <Slider name="Chubby" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsChubby" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsChubby</Data>
+        </Slider>
+        <Slider name="Lean" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLean" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLean</Data>
+        </Slider>
+        <Slider name="Muscle" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsMuscle" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsMuscle</Data>
+        </Slider>
+        <Slider name="SOSlike" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsSOSlike" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsSOSlike</Data>
+        </Slider>
+        <Slider name="LegsSize" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsSize" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsSize</Data>
+        </Slider>
+        <Slider name="LegsThinner" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsThinner" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsThinner</Data>
+        </Slider>
+        <Slider name="LegsChubby" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsChubby" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsChubby</Data>
+        </Slider>
+        <Slider name="LegsKneePit" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsKneePit" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsKneePit</Data>
+        </Slider>
+        <Slider name="LegsCalfSize" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsCalfSize" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsCalfSize</Data>
+        </Slider>
+        <Slider name="LegsCalfWidth" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsCalfWidth" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsCalfWidth</Data>
+        </Slider>
+        <Slider name="LegsCalfUpper" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsCalfUpper" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsCalfUpper</Data>
+        </Slider>
+        <Slider name="LegsCalfLower" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsCalfLower" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsCalfLower</Data>
+        </Slider>
+        <Slider name="LegsCalfFlatten" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsCalfFlatten" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsCalfFlatten</Data>
+        </Slider>
+        <Slider name="LegsShinCrease" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsShinCrease" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsShinCrease</Data>
+        </Slider>
+        <Slider name="FemmeB" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsFemmeB" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsFemmeB</Data>
+        </Slider>
+        <Slider name="BodyMass" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsBodyMass" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsBodyMass</Data>
+        </Slider>
+        <Slider name="SSBBW butt growth" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsSSBBW butt growth" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsSSBBW butt growth</Data>
+        </Slider>
+        <Slider name="SamuelLike" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsSamuelLike" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsSamuelLike</Data>
+        </Slider>
+        <Slider name="LegsKneeInner" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsKneeInner" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsKneeInner</Data>
+        </Slider>
+        <Slider name="LegsCalfSideIn" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsCalfSideIn" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsCalfSideIn</Data>
+        </Slider>
+        <Slider name="LegsCalfOut" invert="false" small="0" big="0">
+            <Data name="Madness_Armor_m_BootsLegsCalfOut" target="Madness_Armor_m_Boots" local="true">HIMBOVanilla DigitigradeKhajiit Madness Boots Male.osd\Madness_Armor_m_BootsLegsCalfOut</Data>
+        </Slider>
+        <Slider name="Wraps" invert="false" small="0" big="0" zap="true">
+            <Data name="shoesWraps" target="shoes">HIMBOVanillaDigitigradeKhajiitWrapsCutMale.osd\shoesWraps</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="2">
+    <SliderSet name="HIMBOSOS DigitigradeKhajiit Amber Boots Male" id="790f413b-4f2b-4651-b894-8032305e5060">
+        <ReferenceInfo ProjectFile="SliderSets\HIMBOSOSDigitigradeKhajiitWrapsCutMale.osp" ProjectName="HIMBOSOSDigitigradeKhajiitWrapsCutMale" ShapeName="FootPaws_Base"/>
+        <DataFolder>HIMBOSOS DigitigradeKhajiit Amber Boots Male</DataFolder>
+        <SourceFile>HIMBOSOS DigitigradeKhajiit Amber Boots Male.nif</SourceFile>
+        <OutputPath>meshes\creationclub\bgssse025\armor\digitigrade\amber</OutputPath>
+        <OutputFile GenWeights="true" PreventMorphFile="false" KeepZappedShapes="false">amberbootsm</OutputFile>
+        <Shape target="Amber Armor_m_Boots">Amber Armor_m_Boots</Shape>
+        <Shape target="FootPaws_Base" DataFolder="VanillaDigitigradeKhajiitFeetMale;HIMBOSOSDigitigradeKhajiitFeetMale">FootPaws_Base</Shape>
+        <Shape target="shoes" DataFolder="HIMBOSOSDigitigradeKhajiitWrapsCutMale">shoes</Shape>
+        <Slider name="Weight 0 to 1" invert="false" small="0" big="100" hidden="true">
+            <Data name="FootPaws_BaseWeight 0 to 1" target="FootPaws_Base">HIMBOSOSDigitigradeKhajiitFeetMale.osd\FootPaws_BaseWeight 0 to 1</Data>
+            <Data name="Amber Armor_m_BootsWeight 0 to 1" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsWeight 0 to 1</Data>
+            <Data name="shoesWeight 0 to 1" target="shoes" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\shoesWeight 0 to 1</Data>
+        </Slider>
+        <Slider name="Chubby" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsChubby" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsChubby</Data>
+        </Slider>
+        <Slider name="Lean" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLean" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLean</Data>
+        </Slider>
+        <Slider name="Muscle" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsMuscle" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsMuscle</Data>
+        </Slider>
+        <Slider name="SOSlike" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsSOSlike" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsSOSlike</Data>
+        </Slider>
+        <Slider name="LegsSize" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsSize" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsSize</Data>
+        </Slider>
+        <Slider name="LegsThinner" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsThinner" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsThinner</Data>
+        </Slider>
+        <Slider name="LegsChubby" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsChubby" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsChubby</Data>
+        </Slider>
+        <Slider name="LegsFemurLower" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsFemurLower" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsFemurLower</Data>
+        </Slider>
+        <Slider name="LegsFemurBack" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsFemurBack" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsFemurBack</Data>
+        </Slider>
+        <Slider name="LegsKneePit" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsKneePit" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsKneePit</Data>
+        </Slider>
+        <Slider name="LegsCalfSize" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsCalfSize" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsCalfSize</Data>
+        </Slider>
+        <Slider name="LegsCalfWidth" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsCalfWidth" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsCalfWidth</Data>
+        </Slider>
+        <Slider name="LegsCalfUpper" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsCalfUpper" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsCalfUpper</Data>
+        </Slider>
+        <Slider name="LegsCalfLower" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsCalfLower" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsCalfLower</Data>
+        </Slider>
+        <Slider name="LegsCalfFlatten" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsCalfFlatten" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsCalfFlatten</Data>
+        </Slider>
+        <Slider name="LegsShinCrease" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsShinCrease" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsShinCrease</Data>
+        </Slider>
+        <Slider name="FemmeB" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsFemmeB" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsFemmeB</Data>
+        </Slider>
+        <Slider name="LegsVastusMReduction" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsVastusMReduction" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsVastusMReduction</Data>
+        </Slider>
+        <Slider name="BodyMass" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsBodyMass" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsBodyMass</Data>
+        </Slider>
+        <Slider name="SSBBW butt growth" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsSSBBW butt growth" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsSSBBW butt growth</Data>
+        </Slider>
+        <Slider name="SamuelLike" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsSamuelLike" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsSamuelLike</Data>
+        </Slider>
+        <Slider name="LegsThighInnerSide" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsThighInnerSide" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsThighInnerSide</Data>
+        </Slider>
+        <Slider name="LegsKneeInner" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsKneeInner" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsKneeInner</Data>
+        </Slider>
+        <Slider name="LegsKneeOuter" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsKneeOuter" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsKneeOuter</Data>
+        </Slider>
+        <Slider name="LegsCalfSideIn" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsCalfSideIn" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsCalfSideIn</Data>
+        </Slider>
+        <Slider name="LegsCalfOut" invert="false" small="0" big="0">
+            <Data name="Amber Armor_m_BootsLegsCalfOut" target="Amber Armor_m_Boots" local="true">HIMBOSOS DigitigradeKhajiit Amber Boots Male.osd\Amber Armor_m_BootsLegsCalfOut</Data>
+        </Slider>
+        <Slider name="Wraps" invert="false" small="0" big="0" zap="true">
+            <Data name="shoesWraps" target="shoes">HIMBOSOSDigitigradeKhajiitWrapsCutMale.osd\shoesWraps</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

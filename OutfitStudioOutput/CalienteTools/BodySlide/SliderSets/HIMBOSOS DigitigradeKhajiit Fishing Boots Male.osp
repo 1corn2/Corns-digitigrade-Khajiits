@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="2">
+    <SliderSet name="HIMBOSOS DigitigradeKhajiit Fishing Boots Male" id="142aa317-09f5-47d2-9051-d2f7627a0ff0">
+        <ReferenceInfo ProjectFile="SliderSets\HIMBOSOSDigitigradeKhajiitWrapsCutMale.osp" ProjectName="HIMBOSOSDigitigradeKhajiitWrapsCutMale" ShapeName="FootPaws_Base"/>
+        <DataFolder>HIMBOSOS DigitigradeKhajiit Fishing Boots Male</DataFolder>
+        <SourceFile>HIMBOSOS DigitigradeKhajiit Fishing Boots Male.nif</SourceFile>
+        <OutputPath>meshes\creationclub\bgssse001\clothes\digitigrade\fishingoutfit</OutputPath>
+        <OutputFile GenWeights="true" PreventMorphFile="false" KeepZappedShapes="false">fishingshoesm</OutputFile>
+        <Shape target="FootPaws_Base" DataFolder="VanillaDigitigradeKhajiitFeetMale;HIMBOSOSDigitigradeKhajiitFeetMale">FootPaws_Base</Shape>
+        <Shape target="Shoes">Shoes</Shape>
+        <Shape target="shoes" DataFolder="HIMBOSOSDigitigradeKhajiitWrapsCutMale">shoes</Shape>
+        <Slider name="Weight 0 to 1" invert="false" small="0" big="100" hidden="true">
+            <Data name="FootPaws_BaseWeight 0 to 1" target="FootPaws_Base">HIMBOSOSDigitigradeKhajiitFeetMale.osd\FootPaws_BaseWeight 0 to 1</Data>
+            <Data name="ShoesWeight 0 to 1" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesWeight 0 to 1</Data>
+            <Data name="shoesWeight 0 to 1" target="shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\shoesWeight 0 to 1</Data>
+        </Slider>
+        <Slider name="Chubby" invert="false" small="0" big="0">
+            <Data name="ShoesChubby" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesChubby</Data>
+        </Slider>
+        <Slider name="Lean" invert="false" small="0" big="0">
+            <Data name="ShoesLean" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLean</Data>
+        </Slider>
+        <Slider name="Muscle" invert="false" small="0" big="0">
+            <Data name="ShoesMuscle" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesMuscle</Data>
+        </Slider>
+        <Slider name="SOSlike" invert="false" small="0" big="0">
+            <Data name="ShoesSOSlike" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesSOSlike</Data>
+        </Slider>
+        <Slider name="LegsSize" invert="false" small="0" big="0">
+            <Data name="ShoesLegsSize" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsSize</Data>
+        </Slider>
+        <Slider name="LegsThinner" invert="false" small="0" big="0">
+            <Data name="ShoesLegsThinner" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsThinner</Data>
+        </Slider>
+        <Slider name="LegsChubby" invert="false" small="0" big="0">
+            <Data name="ShoesLegsChubby" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsChubby</Data>
+        </Slider>
+        <Slider name="LegsKneePit" invert="false" small="0" big="0">
+            <Data name="ShoesLegsKneePit" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsKneePit</Data>
+        </Slider>
+        <Slider name="LegsCalfSize" invert="false" small="0" big="0">
+            <Data name="ShoesLegsCalfSize" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsCalfSize</Data>
+        </Slider>
+        <Slider name="LegsCalfWidth" invert="false" small="0" big="0">
+            <Data name="ShoesLegsCalfWidth" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsCalfWidth</Data>
+        </Slider>
+        <Slider name="LegsCalfUpper" invert="false" small="0" big="0">
+            <Data name="ShoesLegsCalfUpper" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsCalfUpper</Data>
+        </Slider>
+        <Slider name="LegsCalfLower" invert="false" small="0" big="0">
+            <Data name="ShoesLegsCalfLower" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsCalfLower</Data>
+        </Slider>
+        <Slider name="LegsCalfFlatten" invert="false" small="0" big="0">
+            <Data name="ShoesLegsCalfFlatten" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsCalfFlatten</Data>
+        </Slider>
+        <Slider name="LegsShinCrease" invert="false" small="0" big="0">
+            <Data name="ShoesLegsShinCrease" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsShinCrease</Data>
+        </Slider>
+        <Slider name="FemmeB" invert="false" small="0" big="0">
+            <Data name="ShoesFemmeB" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesFemmeB</Data>
+        </Slider>
+        <Slider name="BodyMass" invert="false" small="0" big="0">
+            <Data name="ShoesBodyMass" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesBodyMass</Data>
+        </Slider>
+        <Slider name="SSBBW butt growth" invert="false" small="0" big="0">
+            <Data name="ShoesSSBBW butt growth" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesSSBBW butt growth</Data>
+        </Slider>
+        <Slider name="SamuelLike" invert="false" small="0" big="0">
+            <Data name="ShoesSamuelLike" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesSamuelLike</Data>
+        </Slider>
+        <Slider name="LegsKneeInner" invert="false" small="0" big="0">
+            <Data name="ShoesLegsKneeInner" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsKneeInner</Data>
+        </Slider>
+        <Slider name="LegsKneeOuter" invert="false" small="0" big="0">
+            <Data name="ShoesLegsKneeOuter" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsKneeOuter</Data>
+        </Slider>
+        <Slider name="LegsCalfSideIn" invert="false" small="0" big="0">
+            <Data name="ShoesLegsCalfSideIn" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsCalfSideIn</Data>
+        </Slider>
+        <Slider name="LegsCalfOut" invert="false" small="0" big="0">
+            <Data name="ShoesLegsCalfOut" target="Shoes" local="true">HIMBOSOS DigitigradeKhajiit Fishing Boots Male.osd\ShoesLegsCalfOut</Data>
+        </Slider>
+        <Slider name="Wraps" invert="false" small="0" big="0" zap="true">
+            <Data name="shoesWraps" target="shoes">HIMBOSOSDigitigradeKhajiitWrapsCutMale.osd\shoesWraps</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="2">
+    <SliderSet name="HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male" id="e2490e50-8130-4998-807c-4c8d80a8f26a">
+        <ReferenceInfo ProjectFile="SliderSets\HIMBOSOSDigitigradeKhajiitWrapsCutMale.osp" ProjectName="HIMBOSOSDigitigradeKhajiitWrapsCutMale" ShapeName="FootPaws_Base"/>
+        <DataFolder>HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male</DataFolder>
+        <SourceFile>HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.nif</SourceFile>
+        <OutputPath>meshes\creationclub\bgssse025\armor\digitigrade\darkseducer</OutputPath>
+        <OutputFile GenWeights="true" PreventMorphFile="false" KeepZappedShapes="false">darkseducerbootsm</OutputFile>
+        <Shape target="FootPaws_Base" DataFolder="VanillaDigitigradeKhajiitFeetMale;HIMBOSOSDigitigradeKhajiitFeetMale">FootPaws_Base</Shape>
+        <Shape target="MaleDarkSeducer_Boots">MaleDarkSeducer_Boots</Shape>
+        <Shape target="shoes" DataFolder="HIMBOSOSDigitigradeKhajiitWrapsCutMale">shoes</Shape>
+        <Slider name="Weight 0 to 1" invert="false" small="0" big="100" hidden="true">
+            <Data name="FootPaws_BaseWeight 0 to 1" target="FootPaws_Base">HIMBOSOSDigitigradeKhajiitFeetMale.osd\FootPaws_BaseWeight 0 to 1</Data>
+            <Data name="MaleDarkSeducer_BootsWeight 0 to 1" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsWeight 0 to 1</Data>
+            <Data name="shoesWeight 0 to 1" target="shoes" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\shoesWeight 0 to 1</Data>
+        </Slider>
+        <Slider name="Chubby" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsChubby" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsChubby</Data>
+        </Slider>
+        <Slider name="Lean" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLean" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLean</Data>
+        </Slider>
+        <Slider name="Muscle" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsMuscle" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsMuscle</Data>
+        </Slider>
+        <Slider name="SOSlike" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsSOSlike" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsSOSlike</Data>
+        </Slider>
+        <Slider name="LegsSize" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsSize" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsSize</Data>
+        </Slider>
+        <Slider name="LegsThinner" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsThinner" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsThinner</Data>
+        </Slider>
+        <Slider name="LegsChubby" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsChubby" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsChubby</Data>
+        </Slider>
+        <Slider name="LegsFemurLower" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsFemurLower" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsFemurLower</Data>
+        </Slider>
+        <Slider name="LegsFemurSide" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsFemurSide" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsFemurSide</Data>
+        </Slider>
+        <Slider name="LegsFemurBack" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsFemurBack" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsFemurBack</Data>
+        </Slider>
+        <Slider name="LegsKneePit" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsKneePit" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsKneePit</Data>
+        </Slider>
+        <Slider name="LegsCalfSize" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsCalfSize" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsCalfSize</Data>
+        </Slider>
+        <Slider name="LegsCalfWidth" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsCalfWidth" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsCalfWidth</Data>
+        </Slider>
+        <Slider name="LegsCalfUpper" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsCalfUpper" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsCalfUpper</Data>
+        </Slider>
+        <Slider name="LegsCalfLower" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsCalfLower" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsCalfLower</Data>
+        </Slider>
+        <Slider name="LegsCalfFlatten" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsCalfFlatten" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsCalfFlatten</Data>
+        </Slider>
+        <Slider name="LegsShinCrease" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsShinCrease" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsShinCrease</Data>
+        </Slider>
+        <Slider name="FemmeB" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsFemmeB" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsFemmeB</Data>
+        </Slider>
+        <Slider name="LegsThighUpperSide" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsThighUpperSide" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsThighUpperSide</Data>
+        </Slider>
+        <Slider name="LegsVastusMReduction" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsVastusMReduction" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsVastusMReduction</Data>
+        </Slider>
+        <Slider name="BodyMass" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsBodyMass" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsBodyMass</Data>
+        </Slider>
+        <Slider name="SSBBW butt growth" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsSSBBW butt growth" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsSSBBW butt growth</Data>
+        </Slider>
+        <Slider name="SamuelLike" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsSamuelLike" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsSamuelLike</Data>
+        </Slider>
+        <Slider name="LegsThighInnerSide" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsThighInnerSide" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsThighInnerSide</Data>
+        </Slider>
+        <Slider name="LegsKneeInner" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsKneeInner" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsKneeInner</Data>
+        </Slider>
+        <Slider name="LegsKneeOuter" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsKneeOuter" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsKneeOuter</Data>
+        </Slider>
+        <Slider name="LegsThighIn" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsThighIn" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsThighIn</Data>
+        </Slider>
+        <Slider name="LegsCalfSideIn" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsCalfSideIn" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsCalfSideIn</Data>
+        </Slider>
+        <Slider name="LegsCalfOut" invert="false" small="0" big="0">
+            <Data name="MaleDarkSeducer_BootsLegsCalfOut" target="MaleDarkSeducer_Boots" local="true">HIMBOSOS DigitigradeKhajiit Darkseducer Boots Male.osd\MaleDarkSeducer_BootsLegsCalfOut</Data>
+        </Slider>
+        <Slider name="Wraps" invert="false" small="0" big="0" zap="true">
+            <Data name="shoesWraps" target="shoes">HIMBOSOSDigitigradeKhajiitWrapsCutMale.osd\shoesWraps</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>
